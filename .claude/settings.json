@@ -7,6 +7,5 @@
       "Bash(rm -fr *)",
       "Read(.env)"
     ]
-  },
-  "enabledPlugins": {}
+  }
 }
