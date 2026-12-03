@@ -2,8 +2,13 @@ import type { Metadata } from "next"
 import { JetBrains_Mono } from "next/font/google"
 import "./globals.css"
 
+const title = "Abdulaziz Abdugafurov";
+const description = "Full-Stack Engineer based in Tashkent, Uzbekistan.";
+
 export const metadata: Metadata = {
-  title: "Abdulaziz Abdugafurov",
+  title,
+  description,
+  openGraph: { title, description, siteName: title, type: "website" },
 };
 
 const jetbrainsMono = JetBrains_Mono({
