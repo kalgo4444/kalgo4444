@@ -10,6 +10,7 @@
 !.yarn/releases
 !.yarn/versions
 /audits
+/.playwright-mcp
 /coverage
 /.claude/settings.local.json
 

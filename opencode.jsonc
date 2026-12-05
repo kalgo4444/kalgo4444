@@ -1,3 +1,6 @@
 {
-  "$schema": "https://opencode.ai/config.json",
+	"$schema": "https://opencode.ai/config.json",
+	"plugins": [
+		"abugent@git+https://github.com/kalgo4444/abugent.git#63de817102fc2396d3fac6955d920701b657c4c4",
+	],
 }

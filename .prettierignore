@@ -1,0 +1,5 @@
+bun.lock
+*.md
+.claude
+audits
+.playwright-mcp

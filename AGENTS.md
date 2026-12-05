@@ -9,9 +9,11 @@ bun install
 bun run dev      # next dev
 bun run build    # next build
 bun run start    # next start
+bun run lint     # oxlint (@cloudflare/oxlint-config)
+bun run format   # prettier --write . (config in .prettierrc; skips *.md)
 ```
 
-There is no test runner and no lint script configured. Type-check with `bunx tsc --noEmit`.
+There is no test runner. Type-check with `bunx tsc --noEmit`.
 
 ## Architecture
 
@@ -26,7 +28,8 @@ There is no test runner and no lint script configured. Type-check with `bunx tsc
 
 - `docs/index.md` holds the contact info and `README.md` holds the profile bio. Keep them consistent with the links in the page.
 - Pushing to the remote: use the SSH remote URL (user's global instruction).
-- `opencode.jsonc` and `.claude/settings.json` define agent permissions. Both deny `rm -rf` and reading `.env`; `opencode.jsonc` also denies `git push`.
+- `.claude/settings.json` denies `rm -rf` and reading `.env`. `opencode.jsonc` sets no permissions; it only loads the `abugent` plugin, pinned to a commit.
+- There is no `public/` dir. If you add one, re-add `COPY --from=builder --chown=node:node /app/public ./public` to the Dockerfile runner stage (standalone output doesn't copy it).
 
 <!-- BEGIN:nextjs-agent-rules -->
 
