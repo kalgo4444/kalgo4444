@@ -11,6 +11,7 @@ I also spend a lot of time thinking about how developers can use AI well. Thereâ
 - **Languages:** JavaScript, TypeScript, Python
 - **Front end:** React.js, Next.js
 - **Back end:** NodeJS, NestJS
+- **DevOps:** Linux, Docker, VPS, Hosting
 - **Databases:** PostgreSQL, MongoDB
 - **Tools:** Local LLMs, Ollama, AI agents, MCP
 
