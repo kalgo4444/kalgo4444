@@ -9,12 +9,8 @@ I also spend a lot of time thinking about how developers can use AI well. There�
 ## Stack
 
 - **Languages:** JavaScript, TypeScript, Python
-- **Front end:** React.js, Next.js
-- **Back end:** NodeJS, NestJS
-- **DevOps:** Linux, Docker, VPS, Hosting
+- **Frontend:** React.js, Next.js
+- **Backend:** NodeJS, NestJS
+- **DevOps:** Linux, Docker, VPS, GitHub Actions
 - **Databases:** PostgreSQL, MongoDB
-- **Tools:** Local LLMs, Ollama, AI agents, MCP
-
-## Skills
-
-Web Development · Full-Stack Development · Software Engineer
+- **AI:** Local LLMs, Ollama, AI agents, MCP
