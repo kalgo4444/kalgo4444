@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import { JetBrains_Mono } from 'next/font/google';
 import './globals.css';
 
 const title = 'Abdulaziz Abdugafurov';
@@ -11,15 +10,12 @@ export const metadata: Metadata = {
 	openGraph: { title, description, siteName: title, type: 'website' },
 };
 
-const jetbrainsMono = JetBrains_Mono({
-	subsets: ['latin'],
-	weight: '500',
-});
-
 export default function RootLayout({ children }: LayoutProps<'/'>) {
 	return (
-		<html lang='en' className={`h-full antialiased ${jetbrainsMono.className}`}>
-			<body className='min-h-full flex flex-col'>{children}</body>
+		<html lang='en' className='h-full antialiased'>
+			<body className='min-h-full bg-canvas font-sans text-ink flex flex-col'>
+				{children}
+			</body>
 		</html>
 	);
 }
