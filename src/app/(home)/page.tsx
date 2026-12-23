@@ -51,8 +51,8 @@ export default function Page() {
 								rel={isExternal ? 'noopener noreferrer' : undefined}
 								className={
 									primary
-										? 'flex h-9 items-center justify-center gap-2 rounded-full bg-primary px-5 text-sm leading-none font-medium text-on-primary active:bg-ink-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring'
-										: 'flex h-9 items-center justify-center gap-2 rounded-full border border-hairline-strong bg-canvas px-5 text-sm leading-none font-medium text-ink active:bg-surface-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring'
+										? 'flex h-11 items-center justify-center gap-2 rounded-full bg-primary px-5 text-sm leading-none font-medium text-on-primary active:bg-ink-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring'
+										: 'flex h-11 items-center justify-center gap-2 rounded-full border border-hairline-strong bg-canvas px-5 text-sm leading-none font-medium text-ink active:bg-surface-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring'
 								}
 							>
 								<Icon className='size-4' />
