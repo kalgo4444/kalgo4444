@@ -1,11 +1,6 @@
-node_modules
-.next
-.git
-.claude
-.env*
-*.tsbuildinfo
-Dockerfile
-docker-compose.yml
-.dockerignore
-docs
-README.md
+*
+!package.json
+!bun.lock
+!next.config.ts
+!tsconfig.json
+!src/**
